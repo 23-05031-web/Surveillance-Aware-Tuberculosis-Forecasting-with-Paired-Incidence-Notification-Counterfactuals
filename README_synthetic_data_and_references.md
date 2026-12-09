@@ -85,9 +85,3 @@ and one noise draw of 900; about 90 returns after interruption per year.
 12. Stoner O, Economou T, Drummond Marques da Silva G. A hierarchical framework for correcting under-reporting in count data. *JASA* 114(528):1481-1492, 2019. doi:10.1080/01621459.2019.1573732
 13. Abdon AAM, et al. *Surveillance-Aware Tuberculosis Forecasting with Paired Incidence-Notification Counterfactuals in Batangas City, Philippines* (the protocol paper whose model structure and evaluation design this follows).
 
-## How to describe this in the thesis
-"Monthly notification series were generated from the six-compartment transmission-observation model of the protocol, with
-seasonality, a COVID-style disruption, a case-finding campaign, reporting delay and overdispersed
-noise, scaled to the published 2023 City Health Office figure. The generating process is richer than
-the fitted model, so forecast errors reflect structural misspecification rather than fitting to the
-generator itself. Results evaluate the method and do not describe observed epidemiology in Batangas City."
